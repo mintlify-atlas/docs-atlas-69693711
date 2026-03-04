@@ -1,0 +1,124 @@
+{
+  "projectType": "api-service",
+  "projectName": "Cinefinder",
+  "projectDescription": "A Spring Boot REST API for managing cultural events including movies, theater performances, urban events, and artists",
+  "theme": "palm",
+  "primaryColor": "#E50914",
+  "lightColor": "#FF6B6B",
+  "darkColor": "#B20710",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/data-model",
+              "concepts/error-handling"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api-reference/overview",
+              "api-reference/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api-reference/endpoints/peliculas",
+              "api-reference/endpoints/obras",
+              "api-reference/endpoints/eventos-urbanos",
+              "api-reference/endpoints/artistas",
+              "api-reference/endpoints/categorias",
+              "api-reference/endpoints/participaciones"
+            ]
+          },
+          {
+            "group": "Data Models",
+            "pages": [
+              "api-reference/models/pelicula",
+              "api-reference/models/obra",
+              "api-reference/models/evento-urbano",
+              "api-reference/models/artista",
+              "api-reference/models/categoria",
+              "api-reference/models/participacion"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Development",
+            "pages": [
+              "guides/database-setup",
+              "guides/running-locally",
+              "guides/testing"
+            ]
+          },
+          {
+            "group": "Integration",
+            "pages": [
+              "guides/making-requests",
+              "guides/handling-responses",
+              "guides/error-codes"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Complete CRUD operations for movies, theater performances, and urban events",
+    "Artist management and participation tracking",
+    "Category-based event organization",
+    "RESTful API endpoints with standardized responses",
+    "Comprehensive exception handling with custom error types",
+    "MySQL database integration with JPA/Hibernate"
+  ],
+  "publicApiSurface": [
+    "GET /peliculas - List all movies",
+    "GET /peliculas/{titulo} - Get movie by title",
+    "POST /peliculas - Create new movie",
+    "PUT /peliculas/{id} - Update movie",
+    "DELETE /peliculas/{id} - Delete movie",
+    "GET /obras - List all theater performances",
+    "GET /obras/{titulo} - Get performance by title",
+    "POST /obras - Create new performance",
+    "PUT /obras/{id} - Update performance",
+    "DELETE /obras/{id} - Delete performance",
+    "GET /eventosUrbanos - List all urban events",
+    "GET /eventosUrbanos/{titulo} - Get urban event by title",
+    "POST /eventosUrbanos - Create new urban event",
+    "PUT /eventosUrbanos/{id} - Update urban event",
+    "DELETE /eventosUrbanos/{id} - Delete urban event",
+    "GET /artistas - List all artists",
+    "GET /artistas/{dni} - Get artist by DNI",
+    "POST /artistas - Create new artist",
+    "PUT /artistas/{dni} - Update artist",
+    "DELETE /artistas/{dni} - Delete artist",
+    "GET /categorias - List all categories",
+    "GET /categorias/{nombre} - Get category by name",
+    "POST /categorias - Create new category",
+    "PUT /categorias/{id} - Update category",
+    "DELETE /categorias/{id} - Delete category"
+  ]
+}
